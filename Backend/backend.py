@@ -24,7 +24,7 @@ Session(app)
 CORS(app, resources={r"/auth/*": {
     "origins": [
         "https://sihsite.vercel.app", 
-        "http://localhost:3001"
+        "http://localhost:3000"
     ], 
     "methods": ["POST", "OPTIONS", "GET"],
     "allow_headers": ["Content-Type", "Authorization"],
@@ -35,7 +35,7 @@ CORS(app, resources={r"/auth/*": {
 def after_request(response):
     allowed_origins = [
         'https://sihsite.vercel.app',
-        'http://localhost:3001'
+        'http://localhost:3000'
     ]
     
     origin = request.headers.get('Origin')
@@ -53,7 +53,7 @@ def after_request(response):
 
 
 client = MongoClient(
-    'mongodb+srv://namansrivastava1608:sihsite@sihsite.oecua77.mongodb.net/?retryWrites=true&w=majority&appName=sihsite',
+    'mongodb+srv://karumsanya:0kN0GODzDn8A0bqJ@cluster0.qzxo6sk.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0',
     tls=True
 )
 db = client.sihsite
